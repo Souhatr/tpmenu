@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">menu1</string>
+    <string name="it1">Element1</string>
+    <string name="it2">Element2</string>
+    <string name="it3">Element3</string>
+    <string name="op1">Option1</string>
+    <string name="op2">Option2</string>
+    <string name="m1">Activite 2</string>
+    <string name="m2">Setting</string>
+    <string name="m3">Quitter</string>
+    <string name="p1">Parametres</string>
+    <string name="p2">Langues</string>
+
+
+
+</resources>

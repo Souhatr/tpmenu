@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item
+        android:id="@+id/act2"
+        android:title="@string/m1"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/sett"
+        android:title="@string/m2"
+        app:showAsAction="never" >
+        <menu>
+            <item
+                android:id="@+id/param"
+                app:showAsAction="ifRoom"
+                android:title="@string/p1" />
+            <item
+                android:id="@+id/lang"
+                app:showAsAction="ifRoom"
+                android:title="@string/p2" />
+        </menu>
+    </item>
+    <item
+        android:id="@+id/quitter"
+        android:title="@string/m3"
+        app:showAsAction="never" />
+</menu>

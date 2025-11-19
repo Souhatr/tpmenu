@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Tp53</string>
+    <string name="m1">Call</string>
+    <string name="m2">Send a message</string>
+    <string name="m3">Edit</string>
+    <string name="m4">Delete</string>
+
+</resources>
